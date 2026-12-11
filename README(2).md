@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 🎬 CineMatch - Movie Recommendation System
 CineMatch is a content-based movie recommendation web app built with Python and Streamlit. Select a movie from the available collection and the app recommends five similar movies using a precomputed similarity matrix. Movie posters are retrieved from the TMDB API.
 ✨ Features
@@ -86,3 +87,7 @@ streamlit command not found	Activate the virtual environment and install the dep
 - Keep API credentials out of public repositories.
 - Recommendation quality depends on the quality of the movie dataset and the similarity matrix.
 Built with Python, Streamlit, and TMDB.
+=======
+# Movie_recommender_system
+A content-based movie recommendation web app built with **Python**, **Pandas**, **scikit-learn**, and **Streamlit**. Select a movie and the application recommends five movies with similar content.
+>>>>>>> 3ee6fc0b17897c98b60f0bdf51fa773fd449aed2
